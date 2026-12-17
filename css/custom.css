@@ -38,6 +38,7 @@ h1 {
 h2 {
     font-size: 3rem;
     font-family: 'Charlos', sans-serif;
+    color: #0D20F2;
 }
 
 h3 {
@@ -48,18 +49,31 @@ p {
     font-size: 1.5rem;
 }
 
+.subtle-highlight {
+    background-color: rgba(103, 103, 103, 0.12);
+    /* Soft blue tint */
+    padding: 2px 6px;
+    border-radius: 4px;
+}
 
 .navbar {
     padding-inline: 20em;
 }
 
 footer {
-    background: linear-gradient(to right, #033e6b, #002b4d, #00182b);
+    background-color: #0D20F2;
     color: #c5c5c5;
     padding-inline: 20em;
     padding-block: 3em;
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    font-size: 0.875rem;
+    line-height: 1.6;
 }
 
+footer a {
+    color: #F2DF0D;
+}
 
 /* Navigation */
 .navbar {
@@ -117,12 +131,6 @@ footer {
     color: #F2DF0D;
 }
 
-/* Search */
-.navbar-search {
-    cursor: pointer;
-    font-size: 2rem;
-    color: #0D20F2;
-}
 
 
 /* Logo */
@@ -229,21 +237,19 @@ footer {
 
 .hero-button {
     z-index: 2;
-    display: inline-flex;
-    align-items: center;
-    gap: 15px;
-    padding: 1rem 5rem;
-    border: 1px solid white;
-    border-radius: 25px;
-    background-color: #F2DF0D;
-    color: #0D20f2;
+    display: inline-block;
+    width: fit-content;
+    background: #F2DF0D;
+    color: #0D20F2;
+    padding: 1.2em 2em;
+    font-size: 1.1rem;
+    font-weight: 800;
     text-decoration: none;
-    font-size: 2rem;
-    font-weight: 600;
-    letter-spacing: 2px;
     transition: 0.3s ease;
     margin-top: -5%;
 }
+
+
 
 .hero-button:hover {
     transform: translateY(-5px);
@@ -265,6 +271,23 @@ footer {
 
 
 
+.equipment-section {
+    padding: 3em;
+}
+
+.equipment-section .row {
+    margin: 0;
+}
+
+
+.equipment-section .ski-image {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
 .ski-video-section {
     position: relative;
     width: 100%;
@@ -275,7 +298,6 @@ footer {
     justify-content: center;
     align-items: center;
     isolation: isolate;
-    background-color: #111;
     color: white;
 }
 
@@ -316,12 +338,6 @@ footer {
     margin-bottom: 20px;
 }
 
-.ski-video-content h1 {
-    font-size: clamp(40px, 6vw, 85px);
-    font-weight: 800;
-    line-height: 1.1;
-    margin-bottom: 25px;
-}
 
 .ski-video-content .description {
     max-width: 650px;
@@ -329,54 +345,6 @@ footer {
     font-size: 16px;
     line-height: 1.8;
 }
-
-
-#leaderboards {
-    background: transparent;
-    color: #0D20F2;
-}
-
-.leaderboard-athlete {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 1em 0;
-    border-bottom: 1px solid #0D20F2;
-}
-
-.leaderboard-athlete span {
-    font-weight: 700;
-    font-size: 1.2rem;
-    min-width: 35px;
-}
-
-.leaderboard-athlete p {
-    flex: 1;
-    margin: 0;
-    font-size: 1.3rem;
-}
-
-.leaderboard-athlete strong {
-    font-size: 1rem;
-    white-space: nowrap;
-}
-
-.leaderboard-athlete small {
-    font-size: 1rem;
-}
-
-#leaderboards .update-item h3 {
-    font-size: 2rem;
-    margin-bottom: 1em;
-}
-
-#leaderboards .update-item hr {
-    border: none;
-    border-top: 1px solid #0D20F2;
-    opacity: 1;
-    margin-top: 1.5em;
-}
-
 
 
 /* Mobile */
@@ -401,7 +369,13 @@ footer {
 }
 
 
-
+.frosted-container {
+    background-color: rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4px);
+    padding: 8px 16px;
+    border-radius: 6px;
+    padding-block: 15em;
+}
 
 
 
@@ -420,14 +394,7 @@ footer {
 }
 
 
-.date {
-    font-size: 14px !important;
-}
 
-.gradient1 {
-    background: linear-gradient(to right, #0764aa, #05385f, #052a46);
-    color: white;
-}
 
 .everest-location {
     background: #EFECE6;
@@ -645,8 +612,7 @@ input[type="submit"] {
         color: inherit;
     }
 
-    .mobile-menu,
-    .mobile-search {
+    .mobile-menu {
         display: flex;
         align-items: center;
         justify-content: center;
@@ -800,6 +766,7 @@ input[type="submit"] {
         padding-inline: 3em;
         padding-block: 3em;
     }
+
 
     .copyright {
         margin-top: 60px;

@@ -2,6 +2,23 @@
 <html lang="en">
 
 <head>
+
+    <!-- Primary Meta Tags -->
+    <title>Alpine Rush | Ski Equipment & Gear - Sample Website</title>
+    <meta name="title" content="Alpine Rush | Ski Equipment & Gear">
+    <meta name="description"
+        content="Explore ski equipment, boots, helmets, goggles, and essential winter sports gear. Alpine Rush is a sample website created by Adrian Adriano for web design and development practice.">
+    <meta name="keywords"
+        content="ski equipment, ski gear, ski rentals, ski boots, ski helmets, ski goggles, ski resort, winter sports">
+    <meta name="author" content="Adrian Adriano">
+    <meta name="robots" content="index, follow">
+
+    <!-- Website Information -->
+    <meta name="application-name" content="Alpine Rush">
+    <meta name="generator" content="Handcrafted by Adrian Adriano">
+
+
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Adrian Adriano</title>
@@ -46,14 +63,8 @@
                             <p>Location</p>
                         </a>
                     </li>
-                    <li>
-                        <p>Contact </p>
-                    </li>
                 </ul>
             </nav>
-            <div class="navbar-search">
-                <i class="fa-solid fa-magnifying-glass"></i>
-            </div>
         </div>
         <!--Mobile Nav-->
         <div class="mobile-nav">
@@ -91,9 +102,8 @@
                     <img src="./assets/skier.png" alt="Skier" class="banner-skier">
 
                 </div>
-                <a href="#location" class="hero-button">
-                    EXPLORE MORE
-                    <i class="fa-solid fa-arrow-right"></i>
+                <a href="#location" class="everest-map-link hero-button">
+                    EXPLORE ON GOOGLE MAPS
                 </a>
             </div>
         </section>
@@ -115,79 +125,42 @@
             </p>
         </section>
 
-        <!-- Section Leaderboards -->
-        <section id="everest-updates" class="section-content pt-5" style="background-color: #EFECE6;">
+        <!--Equipment -->
+        <section class="equipment-section" style="background-color: #EFECE6; padding-inline: 20em;">
+            <div class="row align-items-stretch">
 
-            <div class="container">
+                <div class="col-lg-6">
+                    <h2>Find Your Perfect Gear.</h2>
 
-                <div class="section-heading text-center p-3">
-                    <p class="date">MOUNT EVEREST / NEWS & UPDATES</p>
-                    <h2>Latest Updates</h2>
-                    <p>Discover the latest stories, expedition updates, and developments from the world's highest
-                        mountain.</p>
+                    <p>
+                        The right equipment makes all the difference. Explore our collection
+                        of carefully selected ski essentials, built to deliver performance,
+                        comfort, and control on every slope.
+                    </p>
+
+                    <p><b>Equipment categories:</b></p>
+
+                    <ul>
+                        <li><b>Skis</b> – Discover skis designed for stability, speed, and smooth turns across different
+                            terrains.</li>
+                        <li><b>Ski Boots</b> – Get the perfect fit with boots that provide comfort, support, and
+                            precision.</li>
+                        <li><b>Ski Poles</b> – Maintain your balance and rhythm with reliable, lightweight poles.</li>
+                        <li><b>Helmets & Protection</b> – Stay protected with dependable safety equipment.</li>
+                        <li><b>Goggles</b> – Enjoy clear visibility and better mountain awareness in changing
+                            conditions.</li>
+                    </ul>
                 </div>
 
-                <div class="row g-4 mt-4">
-
-                    <!-- UPDATE 01 -->
-                    <div class="col-lg-4 col-md-6">
-                        <div class="update-item">
-                            <p class="date">EXPEDITIONS / 01</p>
-                            <h3>Climbing Season on Everest</h3>
-                            <p>
-                                Explore the challenges of climbing Mount Everest,
-                                from unpredictable weather conditions to the
-                                preparation required for high-altitude expeditions.
-                            </p>
-                            <a href="https://www.nationalgeographic.com/adventure" target="_blank"
-                                rel="noopener noreferrer">
-                                READ MORE <i class="fa-solid fa-arrow-right"></i>
-                            </a>
-                            <hr>
-                        </div>
-                    </div>
-
-                    <!-- UPDATE 02 -->
-                    <div class="col-lg-4 col-md-6">
-                        <div class="update-item">
-                            <p class="date">ENVIRONMENT / 02</p>
-                            <h3>Protecting the Himalayas</h3>
-                            <p>
-                                Learn about environmental challenges facing
-                                Mount Everest, including waste management,
-                                glacier retreat, and the effects of climate change.
-                            </p>
-                            <a href="https://www.icimod.org/" target="_blank" rel="noopener noreferrer">
-                                READ MORE <i class="fa-solid fa-arrow-right"></i>
-                            </a>
-                            <hr>
-                        </div>
-                    </div>
-
-                    <!-- UPDATE 03 -->
-                    <div class="col-lg-4 col-md-6">
-                        <div class="update-item">
-                            <p class="date">MOUNTAINEERING / 03</p>
-                            <h3>The Journey to the Summit</h3>
-                            <p>
-                                Discover the routes, base camps, and demanding
-                                stages climbers encounter on their journey
-                                toward the summit of Mount Everest.
-                            </p>
-                            <a href="https://www.alpineascents.com/" target="_blank" rel="noopener noreferrer">
-                                READ MORE <i class="fa-solid fa-arrow-right"></i>
-                            </a>
-                            <hr>
-                        </div>
-                    </div>
-
+                <div class="col-lg-6 p-0">
+                    <img src="./assets/ski-mask.png" class="ski-image" alt="Ski mask">
                 </div>
 
             </div>
-
         </section>
 
-        <section id="leaderboards" class="ski-video-section">
+        <!--Leaderboards section-->
+        <section id="leaderboards" class="ski-video-section ">
 
             <!-- Background Video -->
             <video class="ski-bg-video" autoplay muted loop playsinline>
@@ -198,13 +171,12 @@
             <div class="ski-video-overlay"></div>
 
             <!-- Leaderboard Content -->
-            <div class="ski-video-content leaderboard-content">
-
-                <div class="section-heading text-center">
+            <div class="ski-video-content ">
+                <div class="text-center">
                     <i class="fa-solid fa-trophy" style="font-size: 20rem; color:  #F2DF0D;"></i>
                     <p><b>SEASON 2026</b></p>
-                    <h2 style="font-size: 6rem;"><b>Skiing Leaderboards</b></h2>
-                    <p style="color: #F2DF0D;">
+                    <h2 class="subtle-highlight" style="font-size: 6rem;"><b>Skiing Leaderboards</b></h2>
+                    <p class="subtle-highlight">
                         Discover the top-performing athletes and their rankings
                         across the world's most exciting skiing disciplines.
                     </p>
@@ -254,7 +226,7 @@
 
                     <a href="https://www.google.com/maps/search/?api=1&query=Mount+Everest" target="_blank"
                         class="everest-map-link">
-                        EXPLORE ON GOOGLE MAPS ↗
+                        EXPLORE ON GOOGLE MAPS
                     </a>
 
                 </div>
@@ -277,95 +249,15 @@
     </main>
     <!-- Footer -->
     <footer>
-        <div class="row">
-            <div class="col-lg-6">
-                <div class="row">
-                    <div class="col-sm-6">
-                        <h3>CONTACT US</h3>
-                        <p>
-                            Address: The Company<br />
-                            11-11 11th Ave<br />
-                            New York, New York<br />
-                        </p>
-
-                        <span class="contact-us">
-                            <a href="https://getfireshot.com/pdf_dGVsOjExMjM0NTY3">
-
-                                <span class="svg-text">
-                                    <i class="fa-solid fa-phone"></i>
-                                    <p>+1 1234567</p>
-                                </span>
-                            </a>
-                            <a href="https://getfireshot.com/pdf_bWFpbHRvOmlyQGNvbXBhbnkuY29t">
-                                <span class="svg-text">
-                                    <i class="fa-solid fa-envelope"></i>
-                                    <p>SEND EMAIL</p>
-
-                                </span>
-                            </a>
-                        </span>
-                    </div>
-                    <div class="col-sm-6">
-                        <h3>QUICK LINKS</h3>
-                        <p>
-                            INFORMATION REQUEST FORM
-                        </p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-6">
-                <div class="row email-alert">
-                    <h3>
-                        INVESTOR EMAIL ALERTS
-                    </h3>
-                    <p>
-                        Required fields denoted by an asterisk (*).<br />
-                        Alert type*
-                    </p>
-                    <form>
-                        <input type="checkbox" id="filing" name="filing" value="filing">
-                        <label for="filing" style="margin-left: 8px;"> Filing</label><br>
-                        <input type="checkbox" id="vehicle2" name="news">
-                        <label for="news" style="margin-left: 8px;"> News</label><br>
-                        <br>
-                        <label for="email">Email*</label><br />
-                        <input type="email" id="email" name="email">
-                        <p></p>
-
-                        <!-- Explicit label (linked via id and for) -->
-                        <input type="checkbox" id="terms" name="terms" value="accepted">
-                        <label for="terms" style="margin-left: 8px;">Agree*
-                        </label>
-                        <p></p>
-                        <p style="margin-left: 24px;">Checking this box indicates your consent to the Personal
-                            Information Cross-Border
-                            Transfer
-                            Authorization and your subscription to Investor Email Alert updates from the Company
-                            Investor Relations website.
-                        </p>
-                        <div class="button-con">
-                            <input type="submit" value="Submit">
-                        </div>
-
-                        <p></p>
-                        <a class="unsubscribe"
-                            href="https://getfireshot.com/pdf_aHR0cDovL2RpZGlnbG9iYWwubG9jYWw6ODA5My9mYXFzLXJlc291cmNlcy9lbWFpbC1hbGVydHM=">
-                            UNSUBSCRIBE
-                        </a>
-                    </form>
-
-                </div>
-            </div>
-        </div>
-        <div class="row copyright">
-
-            <span class="svg-text">
-                <img src="./assets/logo-white.webp" alt="The Company logo" style="height: 40px; width: auto;">
-
-                <i class="fa-regular fa-copyright"></i>
-                <p>2025 The Company</p>
-            </span>
-        </div>
+        <section>
+            <p class="disclaimer">
+                Disclaimer: This website is created for practice and sample purposes only. It is not an official or
+                commercial website.</p>
+            <p class="credit">
+                &copy; 2026 | Built by <a href="https://adrian-adriano.vercel.app/" target="_blank"
+                    rel="noopener noreferrer">Adrian</a>
+            </p>
+        </section>
 
 
     </footer>
