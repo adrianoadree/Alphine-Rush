@@ -1,0 +1,979 @@
+@font-face {
+    font-family: 'Pillar';
+    src: url('../assets/fonts/Pillar.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Charlos';
+    src: url('../assets/fonts/Charlos.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    letter-spacing: 0.05em;
+    word-spacing: 0.25em;
+}
+
+html,
+body {
+    max-width: 100%;
+    overflow-x: hidden;
+    /* Or use 'clip' to preserve sticky positioning */
+}
+
+.outlined-text {
+    /* Fill color of the text */
+    -webkit-text-stroke: 2px #FFFFFF;
+    /* Width and outline color */
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+}
+
+h1 {
+    font-size: 10em;
+}
+
+h2 {
+    font-size: 3rem;
+    font-family: 'Charlos', sans-serif;
+}
+
+h3 {
+    font-size: 2rem;
+}
+
+p {
+    font-size: 1.5rem;
+}
+
+
+.navbar {
+    padding-inline: 20em;
+}
+
+footer {
+    background: linear-gradient(to right, #033e6b, #002b4d, #00182b);
+    color: #c5c5c5;
+    padding-inline: 20em;
+    padding-block: 3em;
+}
+
+
+/* Navigation */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 5%;
+    background: rgba(255, 255, 255, 0.5);
+
+
+}
+
+.navbar-menu ul {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    font-size: 2rem;
+    color: #0D20f2;
+    font-weight: bold;
+    font-family: 'Charlos', sans-serif;
+
+}
+
+.mobile-nav {
+    display: none;
+}
+
+.navbar-menu li p {
+    margin: 0;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.navbar-menu li a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.navbar-menu li p:hover {
+    color: #F2DF0D;
+}
+
+.navbar i:hover {
+    color: #F2DF0D;
+}
+
+/* Search */
+.navbar-search {
+    cursor: pointer;
+    font-size: 2rem;
+    color: #0D20F2;
+}
+
+
+/* Logo */
+.navbar-logo a {
+    font-size: 2rem;
+    color: #0D20F2;
+    text-decoration: none;
+}
+
+.navbar-logo a:hover {
+    color: #F2DF0D;
+}
+
+
+.svg-text {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.svg-text p {
+    margin: 0;
+}
+
+
+
+/* Banner */
+
+/* Banner */
+.banner {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    width: 100%;
+    min-height: 100vh;
+    padding: 100px 5%;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Background video */
+.banner-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+/* Gradient overlay */
+.banner-shader {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba(255, 255, 255, 0.1),
+            rgba(255, 255, 255, 0.25));
+    z-index: -1;
+}
+
+/* Banner text */
+.banner-texts {
+    position: relative;
+    z-index: 1;
+    color: #0D20F2;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Eyebrow */
+.banner-eyebrow {
+    font-size: 2rem;
+    letter-spacing: 5px;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.banner-title {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.banner-title h1 {
+    position: relative;
+    z-index: 1;
+    font-family: 'Pillar', sans-serif;
+    font-size: 50rem;
+    font-weight: normal;
+    text-transform: uppercase;
+    line-height: 0.85;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.hero-button {
+    z-index: 2;
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 1rem 5rem;
+    border: 1px solid white;
+    border-radius: 25px;
+    background-color: #F2DF0D;
+    color: #0D20f2;
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+    margin-top: -5%;
+}
+
+.hero-button:hover {
+    transform: translateY(-5px);
+    color: #FFFFFF;
+    background-color: #0D20f2;
+}
+
+.banner-skier {
+    position: absolute;
+    width: 900px;
+    height: auto;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    object-fit: contain;
+    pointer-events: none;
+}
+
+
+
+.ski-video-section {
+    position: relative;
+    width: 100%;
+    min-height: 650px;
+    height: 85vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    isolation: isolate;
+    background-color: #111;
+    color: white;
+}
+
+/* Background Video */
+.ski-bg-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: -2;
+}
+
+/* Color Overlay */
+.ski-video-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba(255, 255, 255, 0.1),
+            rgba(255, 255, 255, 0.3));
+    z-index: -1;
+}
+
+/* Text Content */
+.ski-video-content {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    width: 90%;
+    text-align: center;
+    padding: 30px;
+}
+
+.ski-video-content .subtitle {
+    font-size: 14px;
+    letter-spacing: 5px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.ski-video-content h1 {
+    font-size: clamp(40px, 6vw, 85px);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.ski-video-content .description {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+#leaderboards {
+    background: transparent;
+    color: #0D20F2;
+}
+
+.leaderboard-athlete {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 1em 0;
+    border-bottom: 1px solid #0D20F2;
+}
+
+.leaderboard-athlete span {
+    font-weight: 700;
+    font-size: 1.2rem;
+    min-width: 35px;
+}
+
+.leaderboard-athlete p {
+    flex: 1;
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+.leaderboard-athlete strong {
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+.leaderboard-athlete small {
+    font-size: 1rem;
+}
+
+#leaderboards .update-item h3 {
+    font-size: 2rem;
+    margin-bottom: 1em;
+}
+
+#leaderboards .update-item hr {
+    border: none;
+    border-top: 1px solid #0D20F2;
+    opacity: 1;
+    margin-top: 1.5em;
+}
+
+
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+    .ski-video-section {
+        min-height: 550px;
+        height: 75vh;
+    }
+
+    .ski-video-content h1 {
+        font-size: 42px;
+    }
+
+    .ski-video-content .subtitle {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    .ski-video-content .description {
+        font-size: 14px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+.row {
+    max-width: 99.8vw;
+}
+
+
+.section-content {
+    padding-block: 3em;
+    padding-inline: 20em;
+}
+
+
+.date {
+    font-size: 14px !important;
+}
+
+.gradient1 {
+    background: linear-gradient(to right, #0764aa, #05385f, #052a46);
+    color: white;
+}
+
+.everest-location {
+    background: #EFECE6;
+    padding: 8em 10%;
+}
+
+/* HEADING SECTION */
+
+.everest-heading {
+    max-width: 900px;
+    margin-bottom: 5em;
+}
+
+.everest-heading span,
+.location-block span {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #0D20F2;
+}
+
+.everest-heading h2 {
+    font-size: clamp(3rem, 6vw, 6rem);
+    line-height: 1;
+    margin: 1rem 0;
+    font-weight: 800;
+    color: #0D20F2;
+}
+
+.everest-heading p {
+    font-size: 2rem;
+    max-width: 750px;
+}
+
+/* TWO-COLUMN LAYOUT */
+
+.everest-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 4em;
+    align-items: stretch;
+}
+
+/* LEFT COLUMN */
+
+.everest-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 3em;
+}
+
+.location-block {
+    border-top: 2px solid #0D20F2;
+    padding-top: 1.5em;
+}
+
+.location-block h3 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 0.5em 0;
+}
+
+.location-block p {
+    font-size: 1.5rem;
+    line-height: 1.5;
+}
+
+.everest-map-link {
+    display: inline-block;
+    width: fit-content;
+    background: #F2DF0D;
+    color: #0D20F2;
+    padding: 1.2em 2em;
+    font-size: 1.1rem;
+    font-weight: 800;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.everest-map-link:hover {
+    background: #0D20F2;
+    color: #EFECE6;
+}
+
+/* RIGHT COLUMN */
+
+.everest-map {
+    min-height: 650px;
+    overflow: hidden;
+    border: 2px solid #0D20F2;
+}
+
+.everest-map iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 650px;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 992px) {
+
+    .everest-content {
+        grid-template-columns: 1fr;
+    }
+
+    .everest-map {
+        min-height: 450px;
+    }
+
+    .everest-map iframe {
+        min-height: 450px;
+    }
+
+}
+
+@media screen and (max-width: 576px) {
+
+    .everest-location {
+        padding: 5em 6%;
+    }
+
+    .everest-heading p {
+        font-size: 1.5rem;
+    }
+
+    .location-block h3 {
+        font-size: 2rem;
+    }
+
+    .location-block p {
+        font-size: 1.2rem;
+    }
+
+}
+
+
+
+.form {
+    font-weight: bold;
+}
+
+.contact-us a {
+    text-decoration: none;
+    color: inherit;
+}
+
+input[type="email"] {
+    width: 400px;
+    height: 50px;
+}
+
+input[type="submit"] {
+    width: 200px;
+    height: 50px;
+    text-transform: uppercase;
+    background-color: rgb(107, 107, 107);
+    border: none;
+    color: white;
+}
+
+.unsubscribe {
+    text-decoration: none;
+    color: inherit;
+    font-size: 10px;
+}
+
+
+/* SVG text combination*/
+.svg-text {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.svg-text img {
+    height: 40px;
+}
+
+.svg-text p {
+    margin: 0;
+}
+
+.copyright {
+    margin-top: 100px;
+}
+
+
+/* TABLET AND MOBILE RESPONSIVE */
+@media screen and (max-width: 1024px) {
+
+    /* GENERAL */
+    h1 {
+        font-size: 6em;
+    }
+
+    h3 {
+        font-size: 22px;
+    }
+
+    /* MOBILE NAVIGATION */
+    .mobile-nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        padding-inline: 3em;
+        padding-block: 1em;
+    }
+
+    .mobile-logo a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    .mobile-menu,
+    .mobile-search {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+    }
+
+    .mobile-logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .mobile-logo .svg-text {
+        display: flex;
+        align-items: center;
+    }
+
+    .navbar {
+        display: none;
+    }
+
+    /* =================================
+       SKIING HERO BANNER
+    ================================= */
+
+    .banner {
+        width: 100%;
+        min-height: 85vh;
+        height: auto;
+        aspect-ratio: auto;
+        padding: 100px 3em;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .banner-texts {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .banner-eyebrow {
+        font-size: clamp(0.9rem, 2.5vw, 1.5rem);
+        letter-spacing: 3px;
+        margin-bottom: 15px;
+    }
+
+    .banner-title {
+        position: relative;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .banner-title h1 {
+        font-family: 'Pillar', sans-serif;
+        font-size: clamp(20rem, 14vw, 11rem);
+        font-weight: normal;
+        line-height: 0.9;
+        white-space: nowrap;
+        margin: 0;
+    }
+
+    .banner-title h1::after {
+        width: 80%;
+        height: 6px;
+        margin: 12px auto 0;
+    }
+
+    /* Foreground skier */
+    .banner-skier {
+        position: absolute;
+        width: 50vw;
+        height: auto;
+        left: 50%;
+        top: 40%;
+        transform: translate(-50%, -50%);
+        z-index: 2;
+        pointer-events: none;
+    }
+
+    .banner-subtext {
+        font-size: clamp(0.9rem, 2vw, 1.1rem);
+        line-height: 1.5;
+        max-width: 550px;
+        margin: 20px auto 0;
+        padding-inline: 10px;
+    }
+
+    .banner-video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* SECTION CONTENT */
+    .section-content {
+        padding-inline: 3em;
+    }
+
+    .section-content p {
+        font-size: 18px;
+    }
+
+    /* CEO SECTION */
+    .from-ceo {
+        padding-inline-start: 3em;
+        padding-block: 3em;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+    }
+
+    /* VIDEO SECTION */
+    .video-con {
+        width: 100%;
+    }
+
+    .video-con iframe {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        height: auto;
+        display: block;
+    }
+
+    /* LATEST EVENTS */
+    .latest-event-con {
+        padding-inline: 3em;
+        padding-block: 3em;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    /* FOOTER */
+    footer {
+        padding-inline: 3em;
+        padding-block: 3em;
+    }
+
+    .copyright {
+        margin-top: 60px;
+    }
+
+    input[type="email"] {
+        width: 300px;
+    }
+
+    .button-con {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    input[type="submit"] {
+        width: 250px;
+        text-align: center;
+    }
+
+    .email-alert h3 {
+        text-align: center;
+        padding-top: 2em;
+        padding-bottom: 1em;
+    }
+
+    /* TABLES */
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .view p {
+        border: 1px solid white;
+        padding: 5px;
+        font-size: 12px;
+        margin-block: 12px;
+    }
+
+    th,
+    td {
+        padding-inline: 8px;
+    }
+
+    .svg-text {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .section-content table,
+    .section-content tbody,
+    .section-content tr,
+    .section-content td {
+        display: block;
+        width: 100%;
+    }
+
+    .section-content th {
+        display: none;
+    }
+
+    .section-content .table-row {
+        padding-block: 1em;
+    }
+
+    .section-content td {
+        padding: 8px 0;
+        width: 100%;
+    }
+
+    .section-content td.view {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding-top: 12px;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .section-content td.view a {
+        text-decoration: none;
+    }
+
+    .section-content td.view p {
+        margin: 0;
+        padding: 6px 12px;
+    }
+}
+
+
+/* =================================
+   SMALL MOBILE DEVICES
+================================= */
+
+@media screen and (max-width: 576px) {
+
+    .mobile-nav {
+        padding-inline: 1.2em;
+    }
+
+    /* HERO BANNER */
+    .banner {
+        min-height: 100svh;
+        padding: 100px 15px;
+    }
+
+    .banner-texts {
+        width: 100%;
+    }
+
+    .banner-eyebrow {
+        font-size: 0.75rem;
+        letter-spacing: 2px;
+        margin-bottom: 18px;
+    }
+
+    .banner-title {
+        width: 100%;
+    }
+
+    .banner-title h1 {
+        font-size: 40vw;
+        line-height: 0.95;
+        white-space: nowrap;
+    }
+
+    .banner-title h1::after {
+        width: 75%;
+        height: 5px;
+        margin-top: 10px;
+    }
+
+    .banner-skier {
+        width: 70vw;
+        left: 50%;
+        top: 35%;
+    }
+
+    .banner-subtext {
+        font-size: 0.85rem;
+        line-height: 1.5;
+        max-width: 330px;
+        margin-top: 20px;
+        padding-inline: 10px;
+    }
+
+
+    /* OTHER SECTIONS */
+    .section-content {
+        padding-inline: 1.2em;
+    }
+
+    .from-ceo,
+    .latest-event-con {
+        padding-inline: 1.2em;
+        padding-block: 2em;
+    }
+
+    footer {
+        padding-inline: 1.2em;
+        padding-block: 2em;
+    }
+
+    input[type="email"] {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .section-content p {
+        font-size: 16px;
+    }
+}
